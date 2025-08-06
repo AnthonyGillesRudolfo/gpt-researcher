@@ -1,8 +1,7 @@
 from langchain_community.document_loaders import PyMuPDFLoader, UnstructuredCSVLoader
 
 # Test PyMuPDFLoader
-
-pdf_loader = PyMuPDFLoader("./ztest_attachdocs/Final Paper - Group 10.pdf")
+pdf_loader = PyMuPDFLoader("./document_attachment/Final Paper - Group 10.pdf")
 try:
     pdf_data = pdf_loader.load()
     print("PDF Data:", pdf_data)

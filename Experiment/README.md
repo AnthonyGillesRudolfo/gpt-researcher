@@ -11,37 +11,37 @@ The experiments in this folder test various scraping methods to optimize how GPT
 
 ## Directory Structure
 
-- **`1A_DPO_Firecrawl_vs_HTML/`** - Contains comparison results between Firecrawl and HTML downloaders
-- **`1A_Firecrawl_scraped_content_results/`** - Stores raw results from Firecrawl scraping tests
-- **`1A_ScraperFirecrawl_ExpRes/`** - Experimental results from GPTR Firecrawl scraper tests
-- **`1A_Tone_ExpRes/`** - Tone analysis experiments on scraped content
-- **`1A_md_ReportRes/`** - Markdown report results generated from scraped content
+- **`DPO_Firecrawl_vs_HTML_Scraping_Result/`** - Contains comparison results between Firecrawl and HTML downloaders
+- **`Firecrawl_scraped_content_context_result/`** - Stores raw results from Firecrawl scraping tests
+- **`GPTR_Firecrawl_Scraper_Result/`** - Experimental results from GPTR Firecrawl scraper tests
+- **`Tone_Exploration_Result/`** - Tone analysis experiments on scraped content
+- **`Depth_Breadth_Exploration_Result/`** - Markdown report results generated from scraped content
 - **`downloader_firecrawldownloader/`** - Firecrawl downloader  outputs
 - **`downloader_htmldownloader/`** - HTML downloader outputs
-- **`ztest_attachdocs/`** - Test documents used for attachment processing experiments
+- **`document_attachment/`** - Test documents used for attachment processing experiments
 
 ## Scripts
 
 The key scripts in this directory include:
 
-- **`z_testFirecrawl.py`** - Test script for the GPTR FireCrawl scraping module with detailed debugging
-- **`z_dpoFirecrawl.py`** - Code to run DPO FireCrawl downloader 
-- **`z_dpoHTML.py`** - Code to run DPO HTML downloader 
-- **`z_dbExp.py`** - Code to run GPT Researcher Deep Research with Resource Monitoring which is used to experiment with the deep and breadth
+- **`GPTR_Firecrawl_test.py`** - Test script for the GPTR FireCrawl scraping module with detailed debugging
+- **`DPO_Firecrawl_Downloader.py`** - Code to run DPO FireCrawl downloader 
+- **`DPO_HTML_Downloader.py`** - Code to run DPO HTML downloader 
+- **`depth_breadth_exploration_test.py`** - Code to run GPT Researcher Deep Research with Resource Monitoring which is used to experiment with the deep and breadth
 
 ## Usage
 
 To run the Firecrawl that is not from DPO for scraping test:
 
 ```bash
-python z_testFirecrawl.py
+python GPTR_Firecrawl_test.py
 ```
 
 To compare Firecrawl and HTML downloaders from DPO:
 
 ```bash
-python z_dpoFirecrawl.py
-python z_dpoHTML.py
+python DPO_Firecrawl_Downloader.py
+python DPO_HTML_Downloader.py
 ```
 
 ## Environment Setup
@@ -69,7 +69,5 @@ Detailed comparison results can be found in the corresponding result directories
 These experiments contribute to improving the scraping capabilities of the [GPT Researcher](https://github.com/assafelovic/gpt-researcher) project by identifying the most effective methods for web content extraction and processing.
 
 ## Notes
-
-- Scripts prefixed with `z_` are experimental and may not be part of the main GPT Researcher workflow
 - Some experiments may require specific API keys or credentials to run successfully
 - The experimental results in this directory are meant for research and development purposes
