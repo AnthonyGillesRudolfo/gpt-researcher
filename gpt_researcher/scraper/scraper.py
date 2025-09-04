@@ -21,6 +21,7 @@ from . import (
 )
 
 from .web_scraper_executor_wrapper.web_scraper_executor_wrapper import WebScraperExecutorWrapper
+from .DPO_firecrawl.DPO_firecrawl import DPOFireCrawlWrapper
 
 class Scraper:
     """
@@ -177,7 +178,8 @@ class Scraper:
             "nodriver": NoDriverScraper,
             "tavily_extract": TavilyExtract,
             "firecrawl": FireCrawl,
-            "web_scraper_executor_wrapper":WebScraperExecutorWrapper
+            "web_scraper_executor_wrapper":WebScraperExecutorWrapper,
+            "dpo_firecrawl_wrapper": DPOFireCrawlWrapper,
         }
 
         scraper_key = None

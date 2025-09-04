@@ -427,14 +427,14 @@ Please answer the following questions:
             print(f"Report Saved to: {saved_file}")
 
     # Generate comprehensive summary
-    if cost_breakdown:
-        summary_file = save_cost_and_resource_summary(
-            cost_breakdown, 
-            resource_breakdown, 
-            total_cost_sum, 
-            OUTPUT_PATH
-        )
-        print(f"\n📋 Analysis summary saved to: {summary_file}")
+    # if cost_breakdown:
+    #     summary_file = save_cost_and_resource_summary(
+    #         cost_breakdown, 
+    #         resource_breakdown, 
+    #         total_cost_sum, 
+    #         OUTPUT_PATH
+    #     )
+    #     print(f"\n📋 Analysis summary saved to: {summary_file}")
 
     # Final summary
     print(f"\n{'='*80}")

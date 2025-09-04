@@ -8,6 +8,7 @@ from .tavily_extract.tavily_extract import TavilyExtract
 from .firecrawl.firecrawl import FireCrawl
 from .scraper import Scraper
 from .web_scraper_executor_wrapper.web_scraper_executor_wrapper import WebScraperExecutorWrapper
+from .DPO_firecrawl.DPO_firecrawl import DPOFireCrawlWrapper
 
 
 __all__ = [
@@ -20,5 +21,6 @@ __all__ = [
     "TavilyExtract",
     "Scraper",
     "FireCrawl",
-    "WebScraperExecutorWrapper"
+    "WebScraperExecutorWrapper",
+    "DPOFireCrawlWrapper",
 ]
