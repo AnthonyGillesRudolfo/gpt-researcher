@@ -52,3 +52,6 @@ server_log.txt
 .cursorrules
 CURSOR_RULES.md
 /.history
+
+# Ignore experiment large files
+Experiment/memray_result/
